@@ -1,0 +1,29 @@
+{
+    "module": "5.8",
+    "experiment": "Final Candidate Training",
+    "candidate_model": "models\\experiments\\module_5_8\\automobile_price_final_candidate.joblib",
+    "training_records": 160,
+    "test_records": 41,
+    "best_cv_rmse": 2142.2729007005155,
+    "candidate_test_metrics": {
+        "MAE": 1613.6030062327861,
+        "RMSE": 2563.1549054158945,
+        "R2": 0.946302114035183
+    },
+    "original_champion_test_metrics": {
+        "MAE": 1595.555253472085,
+        "RMSE": 2505.436948402754,
+        "R2": 0.9486932581525529
+    },
+    "selected_parameters": {
+        "model__learning_rate": 0.05916819650400321,
+        "model__max_depth": 3,
+        "model__max_features": "sqrt",
+        "model__min_samples_leaf": 2,
+        "model__min_samples_split": 7,
+        "model__n_estimators": 205,
+        "model__subsample": 0.8703100983459974
+    },
+    "automatic_champion_replacement": false,
+    "status": "experimental_candidate"
+}

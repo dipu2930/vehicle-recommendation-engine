@@ -1,0 +1,71 @@
+{
+  "Automobile": {
+    "raw_shape": [
+      205,
+      26
+    ],
+    "duplicates_removed": 0,
+    "missing_before": {
+      "normalized-losses": 41,
+      "num-of-doors": 2,
+      "bore": 4,
+      "stroke": 4,
+      "horsepower": 2,
+      "peak-rpm": 2,
+      "price": 4
+    },
+    "actions": [
+      "Loaded original imports-85.data with 26 documented column names and '?' as missing.",
+      "Converted numeric fields to numeric dtype.",
+      "Filled num-of-doors (2 missing) with mode.",
+      "Filled bore, stroke, horsepower and peak-rpm using each column median.",
+      "Kept normalized-losses (41 missing) missing rather than imputing a high-missing optional feature.",
+      "Kept price (4 missing) missing; price should not be fabricated."
+    ],
+    "remaining_missing": {
+      "normalized-losses": 41,
+      "price": 4
+    },
+    "clean_shape": [
+      205,
+      26
+    ]
+  },
+  "Car Evaluation": {
+    "raw_shape": [
+      1728,
+      7
+    ],
+    "duplicates_removed": 0,
+    "missing_before": {},
+    "actions": [
+      "Loaded headerless car.data with seven documented columns, including class.",
+      "Trimmed whitespace in text fields; no missing values or exact duplicate rows found."
+    ],
+    "remaining_missing": {},
+    "clean_shape": [
+      1728,
+      7
+    ]
+  },
+  "Auto MPG": {
+    "raw_shape": [
+      398,
+      9
+    ],
+    "duplicates_removed": 0,
+    "missing_before": {
+      "horsepower": 6
+    },
+    "actions": [
+      "Loaded whitespace-separated auto-mpg.data with nine documented columns.",
+      "Converted '?' in horsepower to missing numeric values.",
+      "Filled six missing horsepower values with the median."
+    ],
+    "remaining_missing": {},
+    "clean_shape": [
+      398,
+      9
+    ]
+  }
+}

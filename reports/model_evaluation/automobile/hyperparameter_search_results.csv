@@ -1,0 +1,3 @@
+model,best_cv_rmse,best_parameters
+Random Forest,2352.0540245529246,"{'max_depth': 12, 'max_features': 'sqrt', 'min_samples_leaf': 1, 'min_samples_split': 3, 'n_estimators': 417}"
+Gradient Boosting,2043.130195144898,"{'learning_rate': np.float64(0.12360099597410618), 'max_depth': 4, 'max_features': 'sqrt', 'min_samples_leaf': 3, 'min_samples_split': 10, 'n_estimators': 289, 'subsample': np.float64(0.7975990992289792)}"

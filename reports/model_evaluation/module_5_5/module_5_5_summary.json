@@ -1,0 +1,18 @@
+{
+    "module": "5.5",
+    "experiment": "Advanced Model Comparison",
+    "dataset_records": 201,
+    "training_records": 160,
+    "testing_records": 41,
+    "numerical_features": 16,
+    "categorical_features": 10,
+    "cross_validation": "5-Fold KFold",
+    "random_state": 42,
+    "primary_selection_metric": "CV_RMSE",
+    "cross_validation_leader": "Gradient Boosting (Tuned)",
+    "leader_cv_rmse": 2142.2729007005155,
+    "leader_test_rmse": 2563.1549054158945,
+    "leader_test_mae": 1613.6030062327861,
+    "leader_test_r2": 0.946302114035183,
+    "current_champion_preserved": true
+}

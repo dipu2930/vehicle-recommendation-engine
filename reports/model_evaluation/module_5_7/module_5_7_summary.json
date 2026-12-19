@@ -1,0 +1,30 @@
+{
+    "module": "5.7",
+    "experiment": "Nested Cross-Validation",
+    "dataset_records": 201,
+    "outer_folds": 5,
+    "inner_folds": 5,
+    "random_search_iterations_per_outer_fold": 25,
+    "random_state": 42,
+    "original_mean_outer_rmse": 2203.720526912399,
+    "nested_tuned_mean_outer_rmse": 2114.566943036328,
+    "nested_cv_leader": "Nested Tuned Gradient Boosting",
+    "nested_tuned_outer_fold_wins": 4,
+    "original_outer_fold_wins": 1,
+    "mean_outer_fold_rmse_improvement": 89.15358387607066,
+    "aggregated_outer_oof_metrics": {
+        "Original Gradient Boosting": {
+            "MAE": 1523.609152206205,
+            "RMSE": 2232.6108917829592,
+            "R2": 0.9206807748644742
+        },
+        "Nested Tuned Gradient Boosting": {
+            "MAE": 1460.7990619164264,
+            "RMSE": 2149.906030168698,
+            "R2": 0.9264485328044417
+        }
+    },
+    "interpretation": "Nested tuning achieved a lower average outer-fold RMSE. It is the leading candidate, but the limited dataset means further external validation is desirable.",
+    "existing_champion_preserved": true,
+    "automatic_model_replacement": false
+}

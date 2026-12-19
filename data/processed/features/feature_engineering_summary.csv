@@ -1,0 +1,4 @@
+dataset,training_records,testing_records,processed_features,target
+automobile,160,41,75,price
+car_evaluation,1382,346,21,class
+auto_mpg,318,80,9,mpg

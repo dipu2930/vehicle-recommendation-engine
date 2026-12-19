@@ -1,0 +1,11 @@
+[
+    "num__cylinders",
+    "num__displacement",
+    "num__horsepower",
+    "num__weight",
+    "num__acceleration",
+    "num__model_year",
+    "cat__origin_1",
+    "cat__origin_2",
+    "cat__origin_3"
+]

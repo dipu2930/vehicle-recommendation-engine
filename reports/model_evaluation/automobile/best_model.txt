@@ -1,0 +1,4 @@
+Best Model: Gradient Boosting
+MAE: 1602.92
+RMSE: 2578.32
+R2 Score: 0.9457

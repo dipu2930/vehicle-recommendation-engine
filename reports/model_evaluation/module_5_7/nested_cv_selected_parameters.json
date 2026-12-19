@@ -1,0 +1,67 @@
+[
+    {
+        "Fold": 1,
+        "Inner_CV_RMSE": 1909.9484160356074,
+        "Best_Parameters": {
+            "model__learning_rate": 0.13697759027522613,
+            "model__max_depth": 3,
+            "model__max_features": "sqrt",
+            "model__min_samples_leaf": 1,
+            "model__min_samples_split": 3,
+            "model__n_estimators": 362,
+            "model__subsample": 0.738478102472822
+        }
+    },
+    {
+        "Fold": 2,
+        "Inner_CV_RMSE": 2301.4731630158067,
+        "Best_Parameters": {
+            "model__learning_rate": 0.06631142620559999,
+            "model__max_depth": 2,
+            "model__max_features": "log2",
+            "model__min_samples_leaf": 2,
+            "model__min_samples_split": 5,
+            "model__n_estimators": 299,
+            "model__subsample": 0.913044397998122
+        }
+    },
+    {
+        "Fold": 3,
+        "Inner_CV_RMSE": 2222.837097996829,
+        "Best_Parameters": {
+            "model__learning_rate": 0.11820441192301301,
+            "model__max_depth": 4,
+            "model__max_features": "log2",
+            "model__min_samples_leaf": 1,
+            "model__min_samples_split": 8,
+            "model__n_estimators": 285,
+            "model__subsample": 0.7337382687387983
+        }
+    },
+    {
+        "Fold": 4,
+        "Inner_CV_RMSE": 1935.552778758094,
+        "Best_Parameters": {
+            "model__learning_rate": 0.05359520812710764,
+            "model__max_depth": 4,
+            "model__max_features": "log2",
+            "model__min_samples_leaf": 3,
+            "model__min_samples_split": 4,
+            "model__n_estimators": 250,
+            "model__subsample": 0.7183537279078693
+        }
+    },
+    {
+        "Fold": 5,
+        "Inner_CV_RMSE": 1921.1159795967458,
+        "Best_Parameters": {
+            "model__learning_rate": 0.03459850959350512,
+            "model__max_depth": 3,
+            "model__max_features": "sqrt",
+            "model__min_samples_leaf": 3,
+            "model__min_samples_split": 4,
+            "model__n_estimators": 363,
+            "model__subsample": 0.8444446951900673
+        }
+    }
+]

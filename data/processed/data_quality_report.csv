@@ -1,0 +1,4 @@
+dataset,records,features,missing_values,duplicates
+AUTOMOBILE,205,26,45,0
+CAR EVALUATION,1728,7,0,0
+AUTO MPG,398,9,0,0

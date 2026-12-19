@@ -1,0 +1,21 @@
+{
+    "automobile": {
+        "bore": "Median imputation",
+        "stroke": "Median imputation",
+        "horsepower": "Median imputation",
+        "peak-rpm": "Median imputation",
+        "num-of-doors": "Mode imputation",
+        "normalized-losses": "Missing values preserved",
+        "price": "Missing target values preserved",
+        "duplicates": "Exact duplicates removed"
+    },
+    "car_evaluation": {
+        "categorical_values": "Whitespace removed and lowercased",
+        "duplicates": "Exact duplicates removed"
+    },
+    "auto_mpg": {
+        "horsepower": "Median imputation",
+        "car_name": "Whitespace removed; capitalization preserved",
+        "duplicates": "Exact duplicates removed"
+    }
+}

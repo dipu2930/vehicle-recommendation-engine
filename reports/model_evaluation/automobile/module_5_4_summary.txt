@@ -1,0 +1,58 @@
+MODULE 5.4: ERROR INVESTIGATION
+=======================================================
+
+Total records: 201
+Training records: 160
+Testing records: 41
+
+MODEL PERFORMANCE
+----------------------------------------
+MAE: 1595.56
+RMSE: 2505.44
+R2 Score: 0.9487
+
+PREDICTION DIRECTION
+----------------------------------------
+Prediction_Direction  Count  Percentage
+     Underprediction     22   53.658537
+      Overprediction     19   46.341463
+
+PRICE SEGMENT ANALYSIS
+----------------------------------------
+Price_Segment  Records  Average_Actual_Price         MAE        RMSE  Mean_Residual      MAPE
+    Below 10K       22           7913.045455  612.290139  765.944688     -82.741891  7.714644
+      10K-20K        9          14076.888889 1471.400469 1805.254402   -1007.193117 11.255739
+    Above 20K       10          34206.500000 3870.477812 4638.194988    3870.477812 11.068266
+
+MANUFACTURER ANALYSIS
+----------------------------------------
+ Manufacturer  Test_Cars  Average_Actual_Price  Average_Predicted_Price         MAE        RMSE  Mean_Residual  Average_Percentage_Error
+          bmw          3          31541.666667             26681.698493 5047.796947 6492.684265    4859.968173                 13.009077
+       peugot          1          11900.000000             15717.695801 3817.695801 3817.695801   -3817.695801                 32.081477
+      porsche          2          35528.000000             32226.527214 3301.472786 3584.676905    3301.472786                  9.142938
+       jaguar          1          35550.000000             32369.416618 3180.583382 3180.583382    3180.583382                  8.946789
+mercedes-benz          5          31452.800000             28640.879704 2811.920296 3253.525230    2811.920296                  9.227515
+   volkswagen          3          10188.333333             10810.118420 1170.456591 1450.903580    -621.785087                 10.231391
+        mazda          3          11761.666667             11755.061718 1106.167427 1200.269858       6.604948                  9.412412
+         saab          2          15000.000000             15540.890481  960.664999 1102.469842    -540.890481                  7.492081
+       toyota          8           9524.500000              9565.468908  777.901348  923.764854     -40.968908                  8.203310
+   mitsubishi          6           8625.666667              9326.521163  702.791684  965.456261    -700.854496                  8.001587
+     plymouth          1           5572.000000              6268.721543  696.721543  696.721543    -696.721543                 12.503976
+       nissan          2           7874.000000              7190.823818  683.176182  686.478790     683.176182                  8.655307
+       subaru          2           7089.500000              7409.177120  357.504563  479.586252    -319.677120                  5.019651
+    chevrolet          1           6295.000000              5969.005925  325.994075  325.994075     325.994075                  5.178619
+        honda          1           6855.000000              6536.691731  318.308269  318.308269     318.308269                  4.643447
+
+LARGEST PREDICTION ERRORS
+----------------------------------------
+ Manufacturer  Actual_Price  Predicted_Price     Residual  Absolute_Error  Percentage_Error Prediction_Direction Price_Segment
+          bmw       41315.0     31060.067293 10254.932707    10254.932707         24.821331      Underprediction     Above 20K
+mercedes-benz       31600.0     26505.155762  5094.844238     5094.844238         16.122925      Underprediction     Above 20K
+      porsche       37028.0     32330.036627  4697.963373     4697.963373         12.687597      Underprediction     Above 20K
+          bmw       36880.0     32273.285027  4606.714973     4606.714973         12.491093      Underprediction     Above 20K
+mercedes-benz       28176.0     24019.650381  4156.349619     4156.349619         14.751383      Underprediction     Above 20K
+       peugot       11900.0     15717.695801 -3817.695801     3817.695801         32.081477       Overprediction       10K-20K
+       jaguar       35550.0     32369.416618  3180.583382     3180.583382          8.946789      Underprediction     Above 20K
+   volkswagen       13295.0     15645.256837 -2350.256837     2350.256837         17.677750       Overprediction       10K-20K
+mercedes-benz       28248.0     26045.786258  2202.213742     2202.213742          7.795999      Underprediction     Above 20K
+mercedes-benz       35056.0     32901.849741  2154.150259     2154.150259          6.144883      Underprediction     Above 20K

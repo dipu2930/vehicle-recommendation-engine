@@ -1,0 +1,31 @@
+AUTOMOBILE PRICE PREDICTION
+MODULE 5.3: MODEL ANALYSIS
+==================================================
+
+MODEL PERFORMANCE
+MAE: 1595.56
+RMSE: 2505.44
+R2 Score: 0.9487
+
+ERROR ANALYSIS
+Mean Residual: 678.53
+Maximum Absolute Error: 10254.93
+Mean Absolute Percentage Error: 9.31%
+
+TOP 15 IMPORTANT FEATURES
+                    Feature  Importance
+           num__curb-weight    0.386075
+           num__engine-size    0.267335
+            num__horsepower    0.080387
+           num__highway-mpg    0.061613
+              num__city-mpg    0.051000
+                 num__width    0.039927
+                num__length    0.032466
+            num__wheel-base    0.022156
+                num__stroke    0.009611
+              cat__make_bmw    0.008424
+ num__power_to_weight_ratio    0.007378
+cat__body-style_convertible    0.005877
+                  num__bore    0.003776
+              num__peak-rpm    0.003638
+      cat__fuel-system_mpfi    0.002379

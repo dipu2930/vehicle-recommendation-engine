@@ -1,0 +1,70 @@
+{
+    "project": "Automobile Price Prediction",
+    "models": [
+        {
+            "model_name": "Automobile Price Final Tuned Candidate",
+            "model_version": "5.8",
+            "model_type": "Gradient Boosting Regressor",
+            "status": "experimental_candidate",
+            "created_at_utc": "2026-12-19T09:37:22.869003+00:00",
+            "model_path": "models\\experiments\\module_5_8\\automobile_price_final_candidate.joblib",
+            "dataset_path": "data\\processed\\automobile_clean.csv",
+            "dataset_sha256": "46bc7547b53685b07230b45b4e4c703e6e1d03b2e5797884c1a0c5514b2b6f16",
+            "dataset_records": 201,
+            "training_records": 160,
+            "test_records": 41,
+            "feature_count": 26,
+            "features": [
+                "symboling",
+                "normalized-losses",
+                "wheel-base",
+                "length",
+                "width",
+                "height",
+                "curb-weight",
+                "engine-size",
+                "bore",
+                "stroke",
+                "compression-ratio",
+                "horsepower",
+                "peak-rpm",
+                "city-mpg",
+                "highway-mpg",
+                "power_to_weight_ratio",
+                "make",
+                "fuel-type",
+                "aspiration",
+                "num-of-doors",
+                "body-style",
+                "drive-wheels",
+                "engine-location",
+                "engine-type",
+                "num-of-cylinders",
+                "fuel-system"
+            ],
+            "cv_folds": 5,
+            "search_iterations": 25,
+            "best_cv_rmse": 2142.2729007005155,
+            "test_metrics": {
+                "MAE": 1613.6030062327861,
+                "RMSE": 2563.1549054158945,
+                "R2": 0.946302114035183
+            },
+            "original_champion_test_metrics": {
+                "MAE": 1595.555253472085,
+                "RMSE": 2505.436948402754,
+                "R2": 0.9486932581525529
+            },
+            "best_parameters": {
+                "model__learning_rate": 0.05916819650400321,
+                "model__max_depth": 3,
+                "model__max_features": "sqrt",
+                "model__min_samples_leaf": 2,
+                "model__min_samples_split": 7,
+                "model__n_estimators": 205,
+                "model__subsample": 0.8703100983459974
+            },
+            "existing_champion_replaced": false
+        }
+    ]
+}

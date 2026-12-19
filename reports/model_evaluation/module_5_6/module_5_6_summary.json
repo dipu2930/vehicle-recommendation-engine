@@ -1,0 +1,29 @@
+{
+    "module": "5.6",
+    "experiment": "Statistical Model Robustness Validation",
+    "dataset_records": 201,
+    "training_records": 160,
+    "testing_records": 41,
+    "cross_validation": {
+        "method": "RepeatedKFold",
+        "splits": 5,
+        "repetitions": 10,
+        "total_folds": 50,
+        "random_state": 42
+    },
+    "original_model_mean_rmse": 2295.0985188273057,
+    "tuned_model_mean_rmse": 2203.1788869260513,
+    "cross_validation_leader": "Tuned Gradient Boosting",
+    "mean_paired_rmse_improvement": 91.91963190125456,
+    "median_paired_rmse_improvement": 104.8480037807027,
+    "tuned_model_wins": 35,
+    "original_model_wins": 15,
+    "ties": 0,
+    "bootstrap_95_percent_interval": {
+        "lower": 20.50614218616248,
+        "upper": 162.49224136036187
+    },
+    "interpretation": "The tuned model shows a positive paired RMSE improvement across the bootstrap interval.",
+    "existing_champion_preserved": true,
+    "automatic_model_replacement": false
+}
