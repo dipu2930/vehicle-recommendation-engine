@@ -1,0 +1,32 @@
+{
+    "module": "6.1",
+    "module_name": "Recommendation Dataset Preparation",
+    "source_dataset": "automobile_clean.csv",
+    "source_records": 205,
+    "recommendation_records": 201,
+    "excluded_records": 4,
+    "recommendation_features": 32,
+    "unique_manufacturers": 22,
+    "unique_body_styles": 5,
+    "unique_fuel_types": 2,
+    "price_information": {
+        "column": "dataset_price",
+        "minimum": 5118.0,
+        "maximum": 45400.0,
+        "currency": "Unverified - original dataset units preserved"
+    },
+    "missing_values": {
+        "normalized-losses": 37
+    },
+    "engineered_features": [
+        "power_to_weight_ratio",
+        "average_mpg",
+        "highway_mpg_advantage",
+        "engine_size_category"
+    ],
+    "validation": {
+        "vehicle_ids_unique": true,
+        "all_prices_valid": true,
+        "duplicate_rows": 0
+    }
+}

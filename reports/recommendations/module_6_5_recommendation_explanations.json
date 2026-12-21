@@ -1,0 +1,270 @@
+[
+    {
+        "rank": 1,
+        "vehicle_id": "AUTO_0173",
+        "vehicle_name": "Toyota Sedan 122cc",
+        "make": "toyota",
+        "dataset_price": 10898.0,
+        "final_score": 0.741,
+        "content_similarity": 0.7651,
+        "preference_score": 0.7169,
+        "recommendation_summary": "Matches 4 of your soft preferences.",
+        "hard_constraint_explanations": [
+            "Fuel Type matches your required value: gas.",
+            "Price 10898.0 is within your maximum budget of 20000."
+        ],
+        "matched_preferences": [
+            "Matches your preferred make: toyota.",
+            "Matches your preferred body style: sedan.",
+            "average mpg is 29.50, meeting your minimum preference of 25.",
+            "horsepower is 92.00, meeting your minimum preference of 80."
+        ],
+        "partially_matched_preferences": [],
+        "unmatched_preferences": [],
+        "total_matched": 4,
+        "total_partially_matched": 0,
+        "total_unmatched": 0
+    },
+    {
+        "rank": 2,
+        "vehicle_id": "AUTO_0170",
+        "vehicle_name": "Toyota Sedan 122cc",
+        "make": "toyota",
+        "dataset_price": 8948.0,
+        "final_score": 0.7349,
+        "content_similarity": 0.7391,
+        "preference_score": 0.7306,
+        "recommendation_summary": "Matches 4 of your soft preferences.",
+        "hard_constraint_explanations": [
+            "Fuel Type matches your required value: gas.",
+            "Price 8948.0 is within your maximum budget of 20000."
+        ],
+        "matched_preferences": [
+            "Matches your preferred make: toyota.",
+            "Matches your preferred body style: sedan.",
+            "average mpg is 31.50, meeting your minimum preference of 25.",
+            "horsepower is 92.00, meeting your minimum preference of 80."
+        ],
+        "partially_matched_preferences": [],
+        "unmatched_preferences": [],
+        "total_matched": 4,
+        "total_partially_matched": 0,
+        "total_unmatched": 0
+    },
+    {
+        "rank": 3,
+        "vehicle_id": "AUTO_0159",
+        "vehicle_name": "Toyota Sedan 98cc",
+        "make": "toyota",
+        "dataset_price": 9258.0,
+        "final_score": 0.7047,
+        "content_similarity": 0.6994,
+        "preference_score": 0.7101,
+        "recommendation_summary": "Matches 3 of your soft preferences. Does not satisfy 1 soft preferences.",
+        "hard_constraint_explanations": [
+            "Fuel Type matches your required value: gas.",
+            "Price 9258.0 is within your maximum budget of 20000."
+        ],
+        "matched_preferences": [
+            "Matches your preferred make: toyota.",
+            "Matches your preferred body style: sedan.",
+            "average mpg is 31.00, meeting your minimum preference of 25."
+        ],
+        "partially_matched_preferences": [],
+        "unmatched_preferences": [
+            "horsepower is 70.00, below your preferred minimum of 80."
+        ],
+        "total_matched": 3,
+        "total_partially_matched": 0,
+        "total_unmatched": 1
+    },
+    {
+        "rank": 4,
+        "vehicle_id": "AUTO_0153",
+        "vehicle_name": "Toyota Sedan 98cc",
+        "make": "toyota",
+        "dataset_price": 6938.0,
+        "final_score": 0.694,
+        "content_similarity": 0.6607,
+        "preference_score": 0.7272,
+        "recommendation_summary": "Matches 3 of your soft preferences. Does not satisfy 1 soft preferences.",
+        "hard_constraint_explanations": [
+            "Fuel Type matches your required value: gas.",
+            "Price 6938.0 is within your maximum budget of 20000."
+        ],
+        "matched_preferences": [
+            "Matches your preferred make: toyota.",
+            "Matches your preferred body style: sedan.",
+            "average mpg is 33.50, meeting your minimum preference of 25."
+        ],
+        "partially_matched_preferences": [],
+        "unmatched_preferences": [
+            "horsepower is 70.00, below your preferred minimum of 80."
+        ],
+        "total_matched": 3,
+        "total_partially_matched": 0,
+        "total_unmatched": 1
+    },
+    {
+        "rank": 5,
+        "vehicle_id": "AUTO_0157",
+        "vehicle_name": "Toyota Sedan 98cc",
+        "make": "toyota",
+        "dataset_price": 7738.0,
+        "final_score": 0.6323,
+        "content_similarity": 0.4758,
+        "preference_score": 0.7888,
+        "recommendation_summary": "Matches 3 of your soft preferences. Does not satisfy 1 soft preferences.",
+        "hard_constraint_explanations": [
+            "Fuel Type matches your required value: gas.",
+            "Price 7738.0 is within your maximum budget of 20000."
+        ],
+        "matched_preferences": [
+            "Matches your preferred make: toyota.",
+            "Matches your preferred body style: sedan.",
+            "average mpg is 42.50, meeting your minimum preference of 25."
+        ],
+        "partially_matched_preferences": [],
+        "unmatched_preferences": [
+            "horsepower is 70.00, below your preferred minimum of 80."
+        ],
+        "total_matched": 3,
+        "total_partially_matched": 0,
+        "total_unmatched": 1
+    },
+    {
+        "rank": 6,
+        "vehicle_id": "AUTO_0160",
+        "vehicle_name": "Toyota Sedan 98cc",
+        "make": "toyota",
+        "dataset_price": 8058.0,
+        "final_score": 0.6243,
+        "content_similarity": 0.5351,
+        "preference_score": 0.7135,
+        "recommendation_summary": "Matches 3 of your soft preferences. Does not satisfy 1 soft preferences.",
+        "hard_constraint_explanations": [
+            "Fuel Type matches your required value: gas.",
+            "Price 8058.0 is within your maximum budget of 20000."
+        ],
+        "matched_preferences": [
+            "Matches your preferred make: toyota.",
+            "Matches your preferred body style: sedan.",
+            "average mpg is 31.50, meeting your minimum preference of 25."
+        ],
+        "partially_matched_preferences": [],
+        "unmatched_preferences": [
+            "horsepower is 70.00, below your preferred minimum of 80."
+        ],
+        "total_matched": 3,
+        "total_partially_matched": 0,
+        "total_unmatched": 1
+    },
+    {
+        "rank": 7,
+        "vehicle_id": "AUTO_0185",
+        "vehicle_name": "Volkswagen Sedan 109cc",
+        "make": "volkswagen",
+        "dataset_price": 9995.0,
+        "final_score": 0.6148,
+        "content_similarity": 0.8432,
+        "preference_score": 0.3864,
+        "recommendation_summary": "Matches 3 of your soft preferences. Does not satisfy 1 soft preferences.",
+        "hard_constraint_explanations": [
+            "Fuel Type matches your required value: gas.",
+            "Price 9995.0 is within your maximum budget of 20000."
+        ],
+        "matched_preferences": [
+            "Matches your preferred body style: sedan.",
+            "average mpg is 29.00, meeting your minimum preference of 25.",
+            "horsepower is 100.00, meeting your minimum preference of 80."
+        ],
+        "partially_matched_preferences": [],
+        "unmatched_preferences": [
+            "Does not match your preferred make: toyota. Actual value: volkswagen."
+        ],
+        "total_matched": 3,
+        "total_partially_matched": 0,
+        "total_unmatched": 1
+    },
+    {
+        "rank": 8,
+        "vehicle_id": "AUTO_0183",
+        "vehicle_name": "Volkswagen Sedan 109cc",
+        "make": "volkswagen",
+        "dataset_price": 8495.0,
+        "final_score": 0.6142,
+        "content_similarity": 0.8434,
+        "preference_score": 0.385,
+        "recommendation_summary": "Matches 3 of your soft preferences. Does not satisfy 1 soft preferences.",
+        "hard_constraint_explanations": [
+            "Fuel Type matches your required value: gas.",
+            "Price 8495.0 is within your maximum budget of 20000."
+        ],
+        "matched_preferences": [
+            "Matches your preferred body style: sedan.",
+            "average mpg is 30.50, meeting your minimum preference of 25.",
+            "horsepower is 85.00, meeting your minimum preference of 80."
+        ],
+        "partially_matched_preferences": [],
+        "unmatched_preferences": [
+            "Does not match your preferred make: toyota. Actual value: volkswagen."
+        ],
+        "total_matched": 3,
+        "total_partially_matched": 0,
+        "total_unmatched": 1
+    },
+    {
+        "rank": 9,
+        "vehicle_id": "AUTO_0182",
+        "vehicle_name": "Volkswagen Sedan 109cc",
+        "make": "volkswagen",
+        "dataset_price": 8195.0,
+        "final_score": 0.613,
+        "content_similarity": 0.8411,
+        "preference_score": 0.385,
+        "recommendation_summary": "Matches 3 of your soft preferences. Does not satisfy 1 soft preferences.",
+        "hard_constraint_explanations": [
+            "Fuel Type matches your required value: gas.",
+            "Price 8195.0 is within your maximum budget of 20000."
+        ],
+        "matched_preferences": [
+            "Matches your preferred body style: sedan.",
+            "average mpg is 30.50, meeting your minimum preference of 25.",
+            "horsepower is 85.00, meeting your minimum preference of 80."
+        ],
+        "partially_matched_preferences": [],
+        "unmatched_preferences": [
+            "Does not match your preferred make: toyota. Actual value: volkswagen."
+        ],
+        "total_matched": 3,
+        "total_partially_matched": 0,
+        "total_unmatched": 1
+    },
+    {
+        "rank": 10,
+        "vehicle_id": "AUTO_0004",
+        "vehicle_name": "Audi Sedan 109cc",
+        "make": "audi",
+        "dataset_price": 13950.0,
+        "final_score": 0.6118,
+        "content_similarity": 0.8494,
+        "preference_score": 0.3742,
+        "recommendation_summary": "Matches 3 of your soft preferences. Does not satisfy 1 soft preferences.",
+        "hard_constraint_explanations": [
+            "Fuel Type matches your required value: gas.",
+            "Price 13950.0 is within your maximum budget of 20000."
+        ],
+        "matched_preferences": [
+            "Matches your preferred body style: sedan.",
+            "average mpg is 27.00, meeting your minimum preference of 25.",
+            "horsepower is 102.00, meeting your minimum preference of 80."
+        ],
+        "partially_matched_preferences": [],
+        "unmatched_preferences": [
+            "Does not match your preferred make: toyota. Actual value: audi."
+        ],
+        "total_matched": 3,
+        "total_partially_matched": 0,
+        "total_unmatched": 1
+    }
+]
